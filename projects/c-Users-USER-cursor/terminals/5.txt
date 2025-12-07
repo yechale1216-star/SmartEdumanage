@@ -1,0 +1,18 @@
+---
+pid: 7152
+cwd: |
+  C:\Users\USER\.cursor
+---
+PS C:\Users\USER\.cursor>
+npm -- version
+npm : The term 'npm' is not recognized as the name of a cmdlet, function, 
+script file, or operable program. Check the spelling of the name, or if a    
+path was included, verify that the path is correct and try again.
+At line:1 char:1
++ npm -- version
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (npm:String) [], CommandNotFou 
+   ndException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+PS C:\Users\USER\.cursor>
